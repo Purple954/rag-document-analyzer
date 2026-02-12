@@ -1,0 +1,118 @@
+MOTOR INSURANCE FRAUD DETECTION GUIDE
+================================================================
+Document: FDG-2024-v2.1
+Department: Special Investigations Unit (SIU)
+Classification: Confidential
+
+1. OVERVIEW OF MOTOR INSURANCE FRAUD IN THE UK
+----------------------------------------------------------------
+Motor insurance fraud costs the UK insurance industry approximately
+£1.2 billion annually. The Association of British Insurers (ABI)
+estimates that fraudulent claims add approximately £50 to every
+honest policyholder's annual premium.
+
+Common types of motor insurance fraud include:
+- Exaggerated claims (most common): Inflating the cost of genuine damage
+- Fabricated claims: Inventing an incident that never occurred
+- Staged accidents: Deliberately causing a collision
+- Ghost broking: Selling fake or invalid insurance policies
+- Application fraud: Providing false information to obtain cheaper cover
+
+2. FRAUD RISK SCORING MODEL
+----------------------------------------------------------------
+Our fraud risk scoring model assigns a score between 0.0 and 1.0 to
+each claim based on five weighted factors:
+
+Factor 1: Claim Frequency (Weight: 25%)
+- Measures how many claims a policyholder has made
+- Score = min(number_of_claims / 5, 1.0)
+- Risk threshold: 3+ claims in 5 years = HIGH
+
+Factor 2: Cost-to-Value Ratio (Weight: 25%)
+- Compares repair cost against vehicle market value
+- Score = min(repair_cost / vehicle_value, 1.0)
+- Risk threshold: Ratio > 0.70 = HIGH
+
+Factor 3: Policy Age at Claim (Weight: 20%)
+- How soon after policy inception the claim was made
+- Score = max(1.0 - days_since_inception / 365, 0.0)
+- Risk threshold: Claim within 60 days = HIGH
+
+Factor 4: Reporting Delay (Weight: 15%)
+- Time between incident and when it was reported
+- Score = min(delay_days / 30, 1.0)
+- Risk threshold: Delay > 7 days = HIGH
+
+Factor 5: Injury Claimed (Weight: 15%)
+- Whether personal injury is part of the claim
+- Score = 0.3 if injury claimed, else 0.0
+- Risk threshold: Any injury claim = ELEVATED
+
+Overall Risk Levels:
+- LOW: Score 0.0 - 0.4 (Proceed normally)
+- MEDIUM: Score 0.4 - 0.7 (Enhanced review required)
+- HIGH: Score 0.7 - 1.0 (Automatic SIU referral)
+
+3. INVESTIGATION TECHNIQUES
+----------------------------------------------------------------
+3.1 Document Analysis
+- Compare signatures across multiple documents
+- Check for inconsistencies in dates, times, and descriptions
+- Verify vehicle identification numbers (VIN)
+- Cross-reference repair estimates with known market rates
+
+3.2 Digital Forensics
+- Analyse photograph metadata (EXIF data) for location and timestamps
+- Check for image manipulation or reuse from previous claims
+- Review social media for contradictory evidence
+- Verify dash cam footage authenticity
+
+3.3 Field Investigation
+- Conduct recorded interviews with claimants
+- Visit accident scene to verify described circumstances
+- Interview witnesses independently
+- Inspect vehicle at claimant's premises without prior notice
+
+3.4 Industry Collaboration
+- Share intelligence via Insurance Fraud Bureau (IFB)
+- Cross-reference with Claims and Underwriting Exchange (CUE)
+- Coordinate with police via Insurance Fraud Enforcement Department (IFED)
+- Participate in City of London Police fraud operations
+
+4. LEGAL FRAMEWORK
+----------------------------------------------------------------
+- Fraud Act 2006: Covers fraud by false representation, failure to
+  disclose, and abuse of position
+- Consumer Insurance (Disclosure and Representations) Act 2012:
+  Governs consumer obligations in insurance contracts
+- Insurance Act 2015: Applies to commercial insurance, duty of
+  fair presentation
+- GDPR: All investigation activities must comply with data protection law
+
+5. CASE STUDY: STAGED ACCIDENT RING (OPERATION WHIPLASH)
+----------------------------------------------------------------
+In 2023, BritGuard SIU identified a network of 12 individuals
+operating across Manchester and Birmingham who staged rear-end
+collisions to generate fraudulent personal injury claims.
+
+Red flags identified:
+- All claimants used the same legal firm for injury claims
+- Claims were filed within 2-3 weeks of policy inception
+- Multiple claimants shared addresses or phone numbers
+- Damage patterns were inconsistent with described speeds
+- Same garages were used repeatedly for repairs
+
+Outcome: 8 convictions under Fraud Act 2006, £340,000 in
+prevented payouts, 12 policies voided, referrals to IFED.
+
+6. REPORTING AND COMPLIANCE
+----------------------------------------------------------------
+- Monthly fraud report submitted to Claims Manager
+- Quarterly report to Board Risk Committee
+- Annual return to ABI and Insurance Fraud Bureau
+- Suspicious Activity Reports (SARs) filed with National Crime Agency
+  as required under Proceeds of Crime Act 2002
+
+Document approved by: David Chen, Head of Special Investigations
+Last reviewed: 1st October 2024
+Next review: 1st April 2025

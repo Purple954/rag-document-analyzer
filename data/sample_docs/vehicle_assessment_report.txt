@@ -1,0 +1,119 @@
+INDEPENDENT VEHICLE ASSESSMENT REPORT
+================================================================
+Report Reference: VAR-2024-11-0892
+Claim Reference: CLM-2024-45621
+Assessment Date: 22nd November 2024
+Assessor: Mark Thompson BSc(Hons), VDA, AEA
+
+VEHICLE DETAILS
+----------------------------------------------------------------
+Registration: YK22 MNP
+Make/Model: Volkswagen Golf GTI (Mk8)
+Year of Manufacture: 2022
+Engine: 2.0 TSI, 245PS
+Transmission: 7-speed DSG
+Colour: Atlantic Blue Metallic
+Odometer: 28,450 miles
+VIN: WVWZZZ1KZPM123456
+
+PRE-ACCIDENT CONDITION
+----------------------------------------------------------------
+Overall Condition: Good
+Service History: Full VW dealer service history (3 stamps)
+MOT Status: Valid until March 2025
+Tyres: All four tyres in good condition (5mm+ tread)
+Bodywork: Minor stone chips on front bumper, otherwise excellent
+Previous Damage: None visible
+
+INCIDENT DETAILS
+----------------------------------------------------------------
+Date of Incident: 18th November 2024
+Location: Junction of A34 and B5066, Staffordshire
+Description: Vehicle was stationary at traffic lights when struck
+from behind by a Ford Transit van. Impact pushed the Golf forward
+into the vehicle in front (Nissan Qashqai).
+
+DAMAGE ASSESSMENT
+----------------------------------------------------------------
+1. REAR DAMAGE (Primary Impact)
+   - Rear bumper: Cracked and deformed, requires replacement
+   - Rear bumper reinforcement bar: Bent, requires replacement
+   - Boot lid: Dented at lower edge, repairable
+   - Rear light cluster (nearside): Cracked lens, requires replacement
+   - Exhaust tailpipe trim: Damaged, requires replacement
+   - Rear parking sensors (x2): Damaged, require replacement
+   - Paint: Respray required on boot lid and surrounding panels
+
+2. FRONT DAMAGE (Secondary Impact)
+   - Front bumper: Scuffed and cracked at lower section
+   - Front bumper reinforcement bar: Intact, no damage
+   - Bonnet: Minor dent at leading edge
+   - Headlight washer jet (offside): Broken, requires replacement
+   - Front parking sensor (x1): Pushed in, requires replacement
+
+3. STRUCTURAL
+   - Rear chassis rails: Inspected, no deformation found
+   - Floor pan: No buckling detected
+   - Wheel alignment: Checked, within specification
+   - Suspension: No visible damage, road test satisfactory
+
+4. MECHANICAL
+   - Engine: Running normally, no warning lights
+   - Transmission: Shifting correctly through all gears
+   - Brakes: Operating normally
+   - Steering: No pull, operates normally
+
+ITEMISED REPAIR ESTIMATE
+----------------------------------------------------------------
+Item                                    Parts (£)    Labour (£)
+----------------------------------------------------------------
+Rear bumper assembly (OEM)                485.00       120.00
+Rear bumper reinforcement bar             165.00        95.00
+Boot lid repair (PDR + blend)               -          280.00
+Rear light cluster N/S (OEM)              320.00        45.00
+Exhaust tailpipe trim                      85.00        30.00
+Rear parking sensors x2                   180.00        60.00
+Front bumper repair and respray             -          350.00
+Bonnet leading edge repair                  -          180.00
+Headlight washer jet O/S                   45.00        25.00
+Front parking sensor x1                    90.00        30.00
+Paint materials                           420.00          -
+Sundry materials (clips, adhesive)         65.00          -
+Wheel alignment check                       -           45.00
+Road test and quality inspection             -           60.00
+----------------------------------------------------------------
+SUBTOTAL                                1,855.00     1,320.00
+VAT (20%)                                                634.00
+----------------------------------------------------------------
+TOTAL ESTIMATE                                       3,809.00
+
+REPAIR vs WRITE-OFF ASSESSMENT
+----------------------------------------------------------------
+Pre-Accident Market Value (Glass's Guide): £24,800.00
+Total Repair Cost: £3,809.00
+Repair-to-Value Ratio: 15.4%
+
+RECOMMENDATION: APPROVE REPAIR
+The repair cost is well within economic limits. The vehicle is
+structurally sound and all damage is confined to bolt-on panels
+and cosmetic items. Repair should be completed at a VW-approved
+body shop to maintain manufacturer warranty.
+
+Estimated Repair Duration: 8-10 working days
+Parts Availability: All parts available, 3-5 day lead time
+
+ADDITIONAL NOTES
+----------------------------------------------------------------
+- Vehicle is still driveable and safe for road use
+- Recommend courtesy car provision during repair period
+- No evidence of pre-existing damage at impact points
+- Photographs (32 images) attached separately as VAR-2024-11-0892-PHOTOS
+
+DECLARATION
+----------------------------------------------------------------
+I confirm that this report represents my independent professional
+assessment of the vehicle and damage described above.
+
+Signed: Mark Thompson BSc(Hons), VDA, AEA
+Date: 22nd November 2024
+Company: Thompson Vehicle Assessments Ltd

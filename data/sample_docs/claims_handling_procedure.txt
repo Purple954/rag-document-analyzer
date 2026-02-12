@@ -1,0 +1,138 @@
+CLAIMS HANDLING PROCEDURE MANUAL
+================================================================
+Document: CHP-2024-v3.2
+Department: Claims Operations
+Last Updated: 15th November 2024
+Classification: Internal Use Only
+
+1. INTRODUCTION
+----------------------------------------------------------------
+This document outlines the standard operating procedures for handling
+motor insurance claims at BritGuard Insurance PLC. All claims handlers
+must follow these procedures to ensure consistent, fair, and timely
+processing of claims.
+
+2. CLAIM REGISTRATION
+----------------------------------------------------------------
+2.1 First Notification of Loss (FNOL)
+- Claims can be reported via phone (0800 555 1234), online portal,
+  or email (claims@britguard-insurance.co.uk)
+- The FNOL handler must capture:
+  a) Policy number and policyholder verification
+  b) Date, time, and location of incident
+  c) Description of what happened
+  d) Third party details (if applicable)
+  e) Police report reference (if applicable)
+  f) Injury details (if applicable)
+
+2.2 Claim Reference Assignment
+- System automatically generates a claim reference (format: CLM-YYYY-NNNNN)
+- Claims are categorised by type:
+  * Accidental Damage (AD)
+  * Third Party (TP)
+  * Theft (TH)
+  * Fire (FI)
+  * Windscreen (WS)
+  * Personal Injury (PI)
+
+2.3 Triage and Allocation
+- Claims are triaged based on complexity and value:
+  * Fast Track: Estimated value under £3,000, straightforward liability
+  * Standard: Estimated value £3,000-£15,000
+  * Complex: Estimated value over £15,000, disputed liability, or injury
+  * Fraud Referral: Any claim flagged by fraud indicators
+
+3. INVESTIGATION
+----------------------------------------------------------------
+3.1 Desktop Review
+- Handler reviews policy terms and cover
+- Checks claim history for the policyholder
+- Verifies no-claims discount eligibility
+- Reviews any fraud flags or alerts
+
+3.2 Vehicle Assessment
+- For claims over £1,000, an independent assessor is appointed
+- Assessor must provide report within 5 working days
+- Report must include:
+  * Damage description and photographs
+  * Repair estimate with itemised costs
+  * Pre-accident condition assessment
+  * Write-off recommendation if applicable
+
+3.3 Liability Investigation
+- For multi-party claims, liability must be determined
+- Evidence considered: CCTV, dash cam, witness statements, police report
+- Liability split must be approved by a Team Leader for disputes
+
+4. FRAUD DETECTION
+----------------------------------------------------------------
+4.1 Red Flag Indicators
+The following indicators should trigger a fraud referral:
+- Claim within 90 days of policy inception
+- Multiple claims from same policyholder within 12 months
+- Repair cost exceeding 70% of vehicle value
+- Reporting delay exceeding 14 days without reasonable explanation
+- Inconsistencies between claim form and damage report
+- Claimant is overly aggressive or insistent on quick settlement
+- Vehicle modifications not declared on policy
+- Claim circumstances match known fraud patterns (e.g., staged accident)
+
+4.2 Fraud Referral Process
+- Handler completes Fraud Referral Form (FRF-001)
+- Case transferred to Special Investigations Unit (SIU)
+- SIU has 30 days to complete investigation
+- Outcomes: Proceed with claim / Reject claim / Report to IFED
+
+4.3 Industry Databases
+- All claims must be checked against:
+  * Claims and Underwriting Exchange (CUE)
+  * Motor Insurance Anti-Fraud and Theft Register (MIAFTR)
+  * Insurance Fraud Enforcement Department (IFED) database
+
+5. SETTLEMENT
+----------------------------------------------------------------
+5.1 Repair Authorisation
+- Repairs under £3,000: Handler can authorise directly
+- Repairs £3,000-£10,000: Team Leader approval required
+- Repairs over £10,000: Claims Manager approval required
+- Total loss / write-off: Claims Manager approval required
+
+5.2 Settlement Calculation
+- Market value determined using Glass's Guide or CAP valuation
+- Deductions: Policy excess, betterment, salvage value
+- Settlement = Market Value - Excess - Betterment + Personal Effects
+
+5.3 Payment Processing
+- Payments processed within 5 working days of authorisation
+- BACS transfer for amounts over £500
+- Cheque for amounts under £500 (if requested)
+- Garage payments made directly to approved repair centres
+
+6. SERVICE LEVEL AGREEMENTS
+----------------------------------------------------------------
+- FNOL to claim registration: Same day
+- Acknowledgement letter: Within 2 working days
+- Assessor appointment: Within 3 working days
+- Desktop review completion: Within 5 working days
+- Settlement offer (Fast Track): Within 10 working days
+- Settlement offer (Standard): Within 20 working days
+- Settlement offer (Complex): Within 40 working days
+- Payment processing: Within 5 working days of acceptance
+
+7. CUSTOMER COMMUNICATION
+----------------------------------------------------------------
+- All communication must be professional and empathetic
+- Updates provided at minimum every 7 working days
+- Key decisions communicated by phone followed by written confirmation
+- Complaint responses within 5 working days (final response within 8 weeks)
+
+8. RECORD KEEPING
+----------------------------------------------------------------
+- All claim documents retained for 7 years from settlement date
+- Digital copies stored in Claims Management System (CMS)
+- Original documents stored in secure archive facility
+- GDPR compliance: Personal data handled per Privacy Policy
+
+Document approved by: Sarah Mitchell, Head of Claims Operations
+Effective from: 1st December 2024
+Review date: 1st December 2025
