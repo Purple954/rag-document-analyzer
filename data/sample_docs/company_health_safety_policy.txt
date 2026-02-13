@@ -1,13 +1,11 @@
 HEALTH AND SAFETY POLICY
 ================================================================
-Whichrate Consulting Ltd
-Unit 7, Enterprise Park, Stafford, Staffordshire, ST18 3AB
 Document Reference: HSP-2024-001
 Revision: 4.0 | Date: January 2024
 
 1. POLICY STATEMENT
 ----------------------------------------------------------------
-Whichrate Consulting Ltd is committed to providing a safe and healthy
+This organisation is committed to providing a safe and healthy
 working environment for all employees, contractors, visitors, and
 anyone who may be affected by our activities. The Managing Director
 has overall responsibility for health and safety within the company.
@@ -22,12 +20,12 @@ We will, so far as is reasonably practicable:
 
 2. ORGANISATION AND RESPONSIBILITIES
 ----------------------------------------------------------------
-2.1 Managing Director (James Whitfield)
+2.1 Managing Director
 - Ultimate responsibility for H&S compliance
 - Ensures adequate resources are allocated
 - Reviews H&S performance quarterly
 
-2.2 Health and Safety Officer (Claire Roberts)
+2.2 Health and Safety Officer
 - Day-to-day management of H&S matters
 - Conducts risk assessments and workplace inspections
 - Manages accident reporting and investigation
@@ -77,7 +75,6 @@ As a consulting firm with predominantly computer-based work:
 
 6. FIRST AID
 ----------------------------------------------------------------
-- Qualified first aiders: Claire Roberts, Tom Davidson
 - First aid kits located in: Kitchen area, Reception, Server Room
 - First aid kits checked monthly and restocked as needed
 - AED (Automated External Defibrillator) located at main entrance
@@ -94,7 +91,6 @@ As a consulting firm with predominantly computer-based work:
 8. MENTAL HEALTH AND WELLBEING
 ----------------------------------------------------------------
 - Employee Assistance Programme (EAP) available 24/7
-- Mental health first aiders: Sarah Chen, David Okonkwo
 - Flexible working arrangements available
 - Workload monitoring by line managers
 - Stress risk assessments conducted as needed
@@ -113,5 +109,4 @@ Given our hybrid working model:
 This policy is reviewed annually by the Managing Director and
 Health and Safety Officer. Next review due: January 2025.
 
-Signed: James Whitfield, Managing Director
 Date: 15th January 2024

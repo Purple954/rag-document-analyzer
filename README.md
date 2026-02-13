@@ -119,7 +119,7 @@ rag-document-analyzer/
 │   └── api.py                 # FastAPI REST API
 ├── dashboard/
 │   ├── app.py                 # Streamlit entry point
-│   └── pages/
+│   └── views/
 │       ├── upload_page.py     # Document upload & management
 │       ├── query_page.py      # Chat interface
 │       └── overview_page.py   # Vector store analytics

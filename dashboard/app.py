@@ -3,6 +3,11 @@ RAG Document Analyzer — Streamlit Dashboard
 Run: streamlit run dashboard/app.py
 """
 
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent.parent))
+
 import streamlit as st
 
 st.set_page_config(
@@ -31,11 +36,11 @@ st.sidebar.markdown(
 )
 
 if page == "Upload & Manage":
-    from dashboard.pages import upload_page
+    from dashboard.views import upload_page
     upload_page.render()
 elif page == "Ask Questions":
-    from dashboard.pages import query_page
+    from dashboard.views import query_page
     query_page.render()
 elif page == "Store Overview":
-    from dashboard.pages import overview_page
+    from dashboard.views import overview_page
     overview_page.render()
